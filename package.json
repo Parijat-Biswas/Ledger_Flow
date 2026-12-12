@@ -1,10 +1,10 @@
 {
   "name": "ledgerflow",
   "version": "1.0.0",
-  "description": "LedgerFlow — Premium Columnar Personal Finance Logs & Reminders Tracker",
-  "main": "index.html",
+  "description": "LedgerFlow — offline personal money tracker (lend/borrow balances, daily budget, split bills) packaged for Android with Capacitor",
+  "main": "www/index.html",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 0"
+    "test": "node tests/ledger.test.js && node tests/charts.test.js && node tests/storage.test.js && node tests/ids.test.js && node tests/app.smoke.test.js"
   },
   "keywords": [
     "personal-finance",
@@ -17,7 +17,14 @@
   "license": "ISC",
   "dependencies": {
     "@capacitor/android": "^5.7.0",
+    "@capacitor/app": "^5.0.8",
     "@capacitor/cli": "^5.7.0",
-    "@capacitor/core": "^5.7.0"
+    "@capacitor/core": "^5.7.0",
+    "@capacitor/filesystem": "^5.2.2",
+    "@capacitor/local-notifications": "^5.0.8",
+    "@capacitor/preferences": "^5.0.8",
+    "@capacitor/share": "^5.0.8",
+    "@capacitor/splash-screen": "^5.0.8",
+    "@capacitor/status-bar": "^5.0.8"
   }
 }
